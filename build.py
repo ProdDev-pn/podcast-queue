@@ -1,9 +1,10 @@
-"""Build feed.xml from queue.json. Playlist order = order in queue.json. Usage: python3 build.py"""
-import json, pathlib
+"""Build feed.xml from queue.json. Playlist order = order in queue.json.
+Usage: python3 build.py [FOLDER]   (no folder = the general queue at the top level)"""
+import json, pathlib, sys
 import xml.etree.ElementTree as E
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
-here = pathlib.Path(__file__).parent
+here = pathlib.Path(__file__).parent / (sys.argv[1] if len(sys.argv) > 1 else "")
 q = json.loads((here / "queue.json").read_text())
 I = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 A = "http://www.w3.org/2005/Atom"
