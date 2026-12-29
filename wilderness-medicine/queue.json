@@ -124,6 +124,16 @@
       "guid": "pq-dbc8d91bfc5bf5c8"
     },
     {
+      "show": "Wilderness Medicine Podcast",
+      "title": "#45: WMS CPG for the Treatment of Pit Viper Envenomations",
+      "published": "15 Dec 2026",
+      "url": "https://feeds.soundcloud.com/stream/2457686130-wildernessmedicinepodcast-wmp-december-2026.mp3",
+      "length": "78244834",
+      "type": "audio/mpeg",
+      "duration": "3259",
+      "guid": "pq-e797dc9824d706f1"
+    },
+    {
       "show": "EM Pulse Podcast™",
       "title": "Scorpions and Spiders",
       "published": "19 Sep 2025",
@@ -134,5 +144,5 @@
       "guid": "pq-68a7a935dea7f529"
     }
   ],
-  "start": "2026-12-29T04:33:22"
+  "start": "2026-12-29T04:42:33"
 }
