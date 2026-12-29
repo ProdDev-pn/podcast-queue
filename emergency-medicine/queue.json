@@ -1,0 +1,228 @@
+{
+  "title": "Emergency Medicine",
+  "description": "A personal listening queue. Audio is served by the original publishers.",
+  "base_url": "https://proddev-pn.github.io/podcast-queue/emergency-medicine/",
+  "episodes": [
+    {
+      "show": "REBEL Cast",
+      "title": "REBEL Core Cast 138.0: A Simple Bedside Approach to Shock",
+      "published": "04 Aug 2025",
+      "url": "https://traffic.libsyn.com/rebelcast/Shock_In_the_Critically_Ill_Patient.m4a",
+      "length": "21417644",
+      "type": "audio/x-m4a",
+      "duration": "0",
+      "guid": "pq-5d91e3a3b4224b9e"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 110 Airway Pitfalls – Live from EMU 2018",
+      "published": "22 May 2018",
+      "url": "https://media.blubrry.com/emc/content.blubrry.com/emc/EMC-110-May2018-Airway-Pitfalls.mp3",
+      "length": "38667872",
+      "type": "audio/mpeg",
+      "duration": "2409",
+      "guid": "pq-005ea1d0c1804b51"
+    },
+    {
+      "show": "The Resus Room",
+      "title": "Can't Intubate Can't Oxygenate; Roadside to Resus",
+      "published": "17 Apr 2023",
+      "url": "https://traffic.libsyn.com/secure/theresusroom/CICO_for_iTunes.mp3?dest-id=367790",
+      "length": "39033793",
+      "type": "audio/mpeg",
+      "duration": "2789",
+      "guid": "pq-dfd532330a2c3160"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 215 Cardiac Arrest Update: Beyond the 2025 Guidelines Part 1: CPR, Defibrillation and Ventilation",
+      "published": "25 Mar 2026",
+      "url": "https://media.blubrry.com/emc/media.blubrry.com/emc/content.blubrry.com/emc/EMC-215-Mar2026-Cardiac-Arrest-Update-Debrillation-CPR-Ventilation.mp3",
+      "length": "108349693",
+      "type": "audio/mpeg",
+      "duration": "6768",
+      "guid": "pq-782d6310e4002669"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 216 Cardiac Arrest Update: Beyond the 2025 ACLS Guidelines Part 2 – Medications, Airway, Termination and Post-ROSC Care",
+      "published": "07 Apr 2026",
+      "url": "https://media.blubrry.com/emc/media.blubrry.com/emc/content.blubrry.com/emc/EMC-216-Apr2026-Cardiac-Arrest-Medications-Airway-Post-ROSC-Management.mp3",
+      "length": "97898624",
+      "type": "audio/mpeg",
+      "duration": "6115",
+      "guid": "pq-fe0eba67c14772aa"
+    },
+    {
+      "show": "The Resus Room",
+      "title": "Reframing Anaphylaxis; Roadside to Resus",
+      "published": "14 May 2026",
+      "url": "https://traffic.libsyn.com/secure/theresusroom/Reframing_Anaphylaxis_R2R_for_iTunes.mp3?dest-id=367790",
+      "length": "37555314",
+      "type": "audio/mpeg",
+      "duration": "2683",
+      "guid": "pq-df7f3d34ff00a81c"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 193 The Crashing Asthmatic – Recognition and Management of Life Threatening Asthma",
+      "published": "02 Apr 2024",
+      "url": "https://media.blubrry.com/emc/content.blubrry.com/emc/EMC-193-Apr2024-Crashing-Asthmatic.mp3",
+      "length": "53895463",
+      "type": "audio/mpeg",
+      "duration": "3364",
+      "guid": "pq-405d43dd1badf479"
+    },
+    {
+      "show": "Core EM - Emergency Medicine Podcast",
+      "title": "Episode 218: Sympathetic Crashing Acute Pulmonary Edema (SCAPE)",
+      "published": "17 Jan 2026",
+      "url": "https://media.blubrry.com/coreem/content.blubrry.com/coreem/SCAPEv2.mp3",
+      "length": "18380435",
+      "type": "audio/mpeg",
+      "duration": "765",
+      "guid": "pq-d2a941d66bc9e1cc"
+    },
+    {
+      "show": "EMplify by EB Medicine",
+      "title": "Acute Coronary Occlusion",
+      "published": "01 Mar 2026",
+      "url": "https://media.blubrry.com/emplify/content.blubrry.com/emplify/Acute_Coronary_Occlusion_with_T_R_Eckler_MD.mp3",
+      "length": "52921198",
+      "type": "audio/mpeg",
+      "duration": "1654",
+      "guid": "pq-5586ce0174c336e4"
+    },
+    {
+      "show": "EM Basic",
+      "title": "111 Hyperkalemia",
+      "published": "03 Feb 2025",
+      "url": "https://traffic.libsyn.com/secure/embasic/Hyperkalemia_EM_BASIC_cramer_w_edits_volume_physical_exam_Final.mp3?dest-id=73130",
+      "length": "21770014",
+      "type": "audio/mpeg",
+      "duration": "1453",
+      "guid": "pq-bf5ab3efe37e497b"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 204 High Risk Pulmonary Embolism Management",
+      "published": "13 May 2025",
+      "url": "https://media.blubrry.com/emc/content.blubrry.com/emc/EMC-204-May2025-High-Risk-PE-Management_2.mp3",
+      "length": "80799077",
+      "type": "audio/mpeg",
+      "duration": "5046",
+      "guid": "pq-1daf8da133a1bbe8"
+    },
+    {
+      "show": "EMplify by EB Medicine",
+      "title": "Episode 64 – Thoracic Aortic Syndromes- An Interview with Dr. Anthony Hackett",
+      "published": "01 Dec 2021",
+      "url": "https://media.blubrry.com/emplify/content.blubrry.com/emplify/Aortic_Syndromes.mp3",
+      "length": "76620882",
+      "type": "audio/mpeg",
+      "duration": "3177",
+      "guid": "pq-b580fe83a0b1fe13"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 118 Trauma – The First and Last 15 Minutes Part 1",
+      "published": "18 Dec 2018",
+      "url": "https://media.blubrry.com/emc/content.blubrry.com/emc/EMC-118-Dec2018-Trauma-Part-1.mp3",
+      "length": "89208710",
+      "type": "audio/mpeg",
+      "duration": "5572",
+      "guid": "pq-425727b693c329de"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 206 Massive Hemorrhage Protocols 2.0 – Update on the 7 Ts",
+      "published": "04 Aug 2025",
+      "url": "https://media.blubrry.com/emc/media.blubrry.com/emc/content.blubrry.com/emc/EMC-206-Aug2025-Massive-Hemorrhage-Protocol-2_0.mp3",
+      "length": "83793755",
+      "type": "audio/mpeg",
+      "duration": "5233",
+      "guid": "pq-94f89a3f1bc0b953"
+    },
+    {
+      "show": "EMplify by EB Medicine",
+      "title": "Sepsis & Septic Shock- An Interview with Dr Lauren Black",
+      "published": "21 Aug 2025",
+      "url": "https://media.blubrry.com/emplify/content.blubrry.com/emplify/Sepsis_and_Septic_Shock_with_Dr_Luaren_Page_Black.mp3",
+      "length": "52463533",
+      "type": "audio/mpeg",
+      "duration": "1639",
+      "guid": "pq-a1334b6cb6cdc800"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 213 Update in Management of Status Epilepticus",
+      "published": "10 Feb 2026",
+      "url": "https://media.blubrry.com/emc/media.blubrry.com/emc/content.blubrry.com/emc/EMC-213-Feb2026-Status-Epilepticus-Update.mp3",
+      "length": "57102881",
+      "type": "audio/mpeg",
+      "duration": "3565",
+      "guid": "pq-8e5e4b412cec453e"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 208 Paradigm Shift in Ischemic Stroke Management Part 1: Disabling Strokes",
+      "published": "28 Oct 2025",
+      "url": "https://media.blubrry.com/emc/media.blubrry.com/emc/content.blubrry.com/emc/EMC-208-Oct2025-Stroke-Update-Disabling-Strokes.mp3",
+      "length": "92424612",
+      "type": "audio/mpeg",
+      "duration": "5772",
+      "guid": "pq-c4b6988a75c57e9e"
+    },
+    {
+      "show": "The Resus Room",
+      "title": "Opioid Overdose; Roadside to Resus",
+      "published": "15 Apr 2025",
+      "url": "https://traffic.libsyn.com/secure/theresusroom/Opioid_Overdose_R2R_iTunes.mp3?dest-id=367790",
+      "length": "42756455",
+      "type": "audio/mpeg",
+      "duration": "3054",
+      "guid": "pq-b8fb8a40be217ca1"
+    },
+    {
+      "show": "EM Clerkship",
+      "title": "Ectopic Pregnancy",
+      "published": "14 Jul 2019",
+      "url": "https://media.blubrry.com/emclerkship/ins.blubrry.com/emclerkship/Ectopic.mp3",
+      "length": "18618767",
+      "type": "audio/mpeg",
+      "duration": "985",
+      "guid": "pq-b549e35402f3dcf0"
+    },
+    {
+      "show": "Core EM - Emergency Medicine Podcast",
+      "title": "Episode 196: The Critically Ill Infant",
+      "published": "01 May 2024",
+      "url": "https://media.blubrry.com/coreem/content.blubrry.com/coreem/The_Critically_Ill_Infant.mp3",
+      "length": "5242880",
+      "type": "audio/mpeg",
+      "duration": "0",
+      "guid": "pq-ab7b44034e01a84d"
+    },
+    {
+      "show": "Emergency Medicine Cases",
+      "title": "Ep 164 Cardiogenic Shock Simplified",
+      "published": "04 Jan 2022",
+      "url": "https://media.blubrry.com/emc/content.blubrry.com/emc/EMC-164-Dec2021-Cardiogenic-Shock.mp3",
+      "length": "43247953",
+      "type": "audio/mpeg",
+      "duration": "2699",
+      "guid": "pq-5784f5377cd225c9"
+    },
+    {
+      "show": "EMCrit FOAM Feed",
+      "title": "EMCrit 436 - When you RSI Shocked Patients, they Tend to Die",
+      "published": "18 Oct 2026",
+      "url": "https://episodes.captivate.fm/episode/ceca5085-3d7f-444f-8021-777ea7f32337.mp3",
+      "length": "37734665",
+      "type": "audio/mpeg",
+      "duration": "2358",
+      "guid": "pq-88074d1b1dde8974"
+    }
+  ],
+  "start": "2026-12-29T01:36:10"
+}
