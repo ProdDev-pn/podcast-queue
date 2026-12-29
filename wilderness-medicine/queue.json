@@ -1,0 +1,78 @@
+{
+  "title": "Wilderness Medicine",
+  "description": "A personal listening queue. Audio is served by the original publishers.",
+  "base_url": "https://proddev-pn.github.io/podcast-queue/wilderness-medicine/",
+  "episodes": [
+    {
+      "show": "Wilderness Medicine Updates",
+      "title": "Ep. 31: Hypothermia Basics",
+      "published": "11 Mar 2026",
+      "url": "https://www.buzzsprout.com/2121343/episodes/18832608-ep-31-hypothermia-basics.mp3",
+      "length": "35737463",
+      "type": "audio/mpeg",
+      "duration": "2974",
+      "guid": "pq-f498c6fea7b92e89"
+    },
+    {
+      "show": "Always On EM - Mayo Clinic Emergency Medicine",
+      "title": "Chapter 11 - What’s cooler than being cool? Ice Cold! - Hypothermic Cardiac Arrest",
+      "published": "01 Oct 2022",
+      "url": "https://mcdn.podbean.com/mf/web/mq6zs7/Hypothermic_Cardiac_Arrest_mixdown9np3p.mp3",
+      "length": "121299469",
+      "type": "audio/mpeg",
+      "duration": "5060",
+      "guid": "pq-bcccfdfcb30a4c0c"
+    },
+    {
+      "show": "Wilderness Medicine Updates",
+      "title": "Ep. 12 - Resuscitation of the Buried Avalanche Victim, Part 1: Physiology",
+      "published": "26 Jan 2024",
+      "url": "https://www.buzzsprout.com/2121343/episodes/14384043-ep-12-resuscitation-of-the-buried-avalanche-victim-part-1-physiology.mp3",
+      "length": "13451365",
+      "type": "audio/mpeg",
+      "duration": "1116",
+      "guid": "pq-0d44d9817ea74403"
+    },
+    {
+      "show": "Wilderness Medicine Updates",
+      "title": "Ep. 17 - Resuscitation of the Buried Avalanche Victim, Part 2: The Rescue Algorithm",
+      "published": "14 Nov 2024",
+      "url": "https://www.buzzsprout.com/2121343/episodes/16110338-ep-17-resuscitation-of-the-buried-avalanche-victim-part-2-the-rescue-algorithm.mp3",
+      "length": "30560360",
+      "type": "audio/mpeg",
+      "duration": "2543",
+      "guid": "pq-c1a6f41aa252fb01"
+    },
+    {
+      "show": "PHEMCAST",
+      "title": "Cold Injury",
+      "published": "07 Feb 2022",
+      "url": "https://public-api.wordpress.com/wpcom/v2/sites/97279395/podcast-play/1483.mp3",
+      "length": "68626935",
+      "type": "audio/mpeg",
+      "duration": "2859",
+      "guid": "pq-d9e683b81d599014"
+    },
+    {
+      "show": "The Internet Book of Critical Care Podcast",
+      "title": "IBCC Episode 62 - Carbon Monoxide Poisoning",
+      "published": "10 Nov 2019",
+      "url": "https://traffic.libsyn.com/secure/ibccpodcast/IBCC_EP_62_-_Carbon_Monoxide_Poisoning.mp3?dest-id=759227",
+      "length": "46897747",
+      "type": "audio/mpeg",
+      "duration": "1954",
+      "guid": "pq-fe5b12c9167b5b9b"
+    },
+    {
+      "show": "PHEMCAST",
+      "title": "Drowning",
+      "published": "25 Feb 2021",
+      "url": "https://public-api.wordpress.com/wpcom/v2/sites/97279395/podcast-play/1303.mp3",
+      "length": "73191676",
+      "type": "audio/mpeg",
+      "duration": "3049",
+      "guid": "pq-a4a3a15a436d923a"
+    }
+  ],
+  "start": "2026-12-29T01:51:59"
+}

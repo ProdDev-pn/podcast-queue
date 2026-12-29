@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Wilderness Medicine</title>
+    <link>https://proddev-pn.github.io/podcast-queue/wilderness-medicine/</link>
+    <language>en-us</language>
+    <description>A personal listening queue. Audio is served by the original publishers.</description>
+    <atom:link href="https://proddev-pn.github.io/podcast-queue/wilderness-medicine/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Wilderness Medicine</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://proddev-pn.github.io/podcast-queue/wilderness-medicine/cover.png" />
+    <itunes:category>Education</itunes:category>
+    <item>
+      <title>Wilderness Medicine Updates: Ep. 31: Hypothermia Basics</title>
+      <description>From Wilderness Medicine Updates. Originally published 11 Mar 2026.</description>
+      <guid isPermaLink="false">pq-f498c6fea7b92e89</guid>
+      <pubDate>Tue, 29 Dec 2026 01:52:59 +0000</pubDate>
+      <enclosure url="https://www.buzzsprout.com/2121343/episodes/18832608-ep-31-hypothermia-basics.mp3" length="35737463" type="audio/mpeg" />
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2974</itunes:duration>
+    </item>
+    <item>
+      <title>Always On EM - Mayo Clinic Emergency Medicine: Chapter 11 - What’s cooler than being cool? Ice Cold! - Hypothermic Cardiac Arrest</title>
+      <description>From Always On EM - Mayo Clinic Emergency Medicine. Originally published 01 Oct 2022.</description>
+      <guid isPermaLink="false">pq-bcccfdfcb30a4c0c</guid>
+      <pubDate>Tue, 29 Dec 2026 01:53:59 +0000</pubDate>
+      <enclosure url="https://mcdn.podbean.com/mf/web/mq6zs7/Hypothermic_Cardiac_Arrest_mixdown9np3p.mp3" length="121299469" type="audio/mpeg" />
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>5060</itunes:duration>
+    </item>
+    <item>
+      <title>Wilderness Medicine Updates: Ep. 12 - Resuscitation of the Buried Avalanche Victim, Part 1: Physiology</title>
+      <description>From Wilderness Medicine Updates. Originally published 26 Jan 2024.</description>
+      <guid isPermaLink="false">pq-0d44d9817ea74403</guid>
+      <pubDate>Tue, 29 Dec 2026 01:54:59 +0000</pubDate>
+      <enclosure url="https://www.buzzsprout.com/2121343/episodes/14384043-ep-12-resuscitation-of-the-buried-avalanche-victim-part-1-physiology.mp3" length="13451365" type="audio/mpeg" />
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1116</itunes:duration>
+    </item>
+    <item>
+      <title>Wilderness Medicine Updates: Ep. 17 - Resuscitation of the Buried Avalanche Victim, Part 2: The Rescue Algorithm</title>
+      <description>From Wilderness Medicine Updates. Originally published 14 Nov 2024.</description>
+      <guid isPermaLink="false">pq-c1a6f41aa252fb01</guid>
+      <pubDate>Tue, 29 Dec 2026 01:55:59 +0000</pubDate>
+      <enclosure url="https://www.buzzsprout.com/2121343/episodes/16110338-ep-17-resuscitation-of-the-buried-avalanche-victim-part-2-the-rescue-algorithm.mp3" length="30560360" type="audio/mpeg" />
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2543</itunes:duration>
+    </item>
+    <item>
+      <title>PHEMCAST: Cold Injury</title>
+      <description>From PHEMCAST. Originally published 07 Feb 2022.</description>
+      <guid isPermaLink="false">pq-d9e683b81d599014</guid>
+      <pubDate>Tue, 29 Dec 2026 01:56:59 +0000</pubDate>
+      <enclosure url="https://public-api.wordpress.com/wpcom/v2/sites/97279395/podcast-play/1483.mp3" length="68626935" type="audio/mpeg" />
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2859</itunes:duration>
+    </item>
+    <item>
+      <title>The Internet Book of Critical Care Podcast: IBCC Episode 62 - Carbon Monoxide Poisoning</title>
+      <description>From The Internet Book of Critical Care Podcast. Originally published 10 Nov 2019.</description>
+      <guid isPermaLink="false">pq-fe5b12c9167b5b9b</guid>
+      <pubDate>Tue, 29 Dec 2026 01:57:59 +0000</pubDate>
+      <enclosure url="https://traffic.libsyn.com/secure/ibccpodcast/IBCC_EP_62_-_Carbon_Monoxide_Poisoning.mp3?dest-id=759227" length="46897747" type="audio/mpeg" />
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1954</itunes:duration>
+    </item>
+    <item>
+      <title>PHEMCAST: Drowning</title>
+      <description>From PHEMCAST. Originally published 25 Feb 2021.</description>
+      <guid isPermaLink="false">pq-a4a3a15a436d923a</guid>
+      <pubDate>Tue, 29 Dec 2026 01:58:59 +0000</pubDate>
+      <enclosure url="https://public-api.wordpress.com/wpcom/v2/sites/97279395/podcast-play/1303.mp3" length="73191676" type="audio/mpeg" />
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3049</itunes:duration>
+    </item>
+  </channel>
+</rss>
