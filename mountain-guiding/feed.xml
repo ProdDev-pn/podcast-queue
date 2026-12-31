@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Mountain Guiding</title>
+    <link>https://proddev-pn.github.io/podcast-queue/mountain-guiding/</link>
+    <language>en-us</language>
+    <description>A personal listening queue. Audio is served by the original publishers.</description>
+    <atom:link href="https://proddev-pn.github.io/podcast-queue/mountain-guiding/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Mountain Guiding</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://proddev-pn.github.io/podcast-queue/mountain-guiding/cover.png" />
+    <itunes:category>Education</itunes:category>
+    <item>
+      <title>Delivering Adventure: How to be a Great Guide with Bruce Wilson</title>
+      <description>From Delivering Adventure. Originally published 18 Nov 2022.</description>
+      <guid isPermaLink="false">pq-979047f26aab84fe</guid>
+      <pubDate>Thu, 31 Dec 2026 23:19:47 +0000</pubDate>
+      <enclosure url="https://podcasts.captivate.fm/media/d69ca503-9aac-47e8-8536-bd8767219398/S1-E14-YouTube-converted.mp3" length="63292457" type="audio/mpeg" />
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2640</itunes:duration>
+    </item>
+    <item>
+      <title>Delivering Adventure: How to be the Leader with Erin Tierney</title>
+      <description>From Delivering Adventure. Originally published 15 Jan 2024.</description>
+      <guid isPermaLink="false">pq-23af44f3a0259268</guid>
+      <pubDate>Thu, 31 Dec 2026 23:20:47 +0000</pubDate>
+      <enclosure url="https://podcasts.captivate.fm/media/181af64e-1597-4191-b341-5095a208c5e5/S2-E4-YouTube-converted.mp3" length="76084337" type="audio/mpeg" />
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3173</itunes:duration>
+    </item>
+    <item>
+      <title>Delivering Adventure: How to Communicate Risk with Will Gadd</title>
+      <description>From Delivering Adventure. Originally published 08 Feb 2024.</description>
+      <guid isPermaLink="false">pq-0f67c622c3401032</guid>
+      <pubDate>Thu, 31 Dec 2026 23:21:47 +0000</pubDate>
+      <enclosure url="https://podcasts.captivate.fm/media/c78d3a2a-794e-461c-b92b-37de9feddb60/S2-E9-YouTube-converted.mp3" length="82075216" type="audio/mpeg" />
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3423</itunes:duration>
+    </item>
+    <item>
+      <title>the Sharp End Podcast: Ep 130 - The Differences Between Personal and Professional Risk Management - Jason Martin</title>
+      <description>From the Sharp End Podcast. Originally published 01 Nov 2026.</description>
+      <guid isPermaLink="false">pq-89feb8d35d1a534e</guid>
+      <pubDate>Thu, 31 Dec 2026 23:22:47 +0000</pubDate>
+      <enclosure url="https://chrt.fm/track/CB49F9/http://feeds.soundcloud.com/stream/2430033624-the_sharp_end-ep-130-the-differences-between.mp3" length="81006131" type="audio/mpeg" />
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3375</itunes:duration>
+    </item>
+    <item>
+      <title>Delivering Adventure: Common Mistakes Behind Accidents with Colin Zacharius</title>
+      <description>From Delivering Adventure. Originally published 24 Sep 2026.</description>
+      <guid isPermaLink="false">pq-2ebb5b4dba0647d2</guid>
+      <pubDate>Thu, 31 Dec 2026 23:23:47 +0000</pubDate>
+      <enclosure url="https://episodes.captivate.fm/episode/5246306e-d6ae-40bd-8b19-ef76c0140830.mp3" length="108113154" type="audio/mpeg" />
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>4505</itunes:duration>
+    </item>
+    <item>
+      <title>Delivering Adventure: Decision Making in High-Risk Situations with Colin Zacharius</title>
+      <description>From Delivering Adventure. Originally published 28 Jan 2026.</description>
+      <guid isPermaLink="false">pq-96732bd3390a8721</guid>
+      <pubDate>Thu, 31 Dec 2026 23:24:47 +0000</pubDate>
+      <enclosure url="https://episodes.captivate.fm/episode/74d4b666-17fb-4cc7-aa15-470494167b2b.mp3" length="95862025" type="audio/mpeg" />
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3992</itunes:duration>
+    </item>
+    <item>
+      <title>The Avalanche Hour Podcast: Reading the Signs: Avalanche Risk and Decision-Making with Ian McCammon</title>
+      <description>From The Avalanche Hour Podcast. Originally published 20 Feb 2025.</description>
+      <guid isPermaLink="false">pq-8a8130f6d2e8cbd0</guid>
+      <pubDate>Thu, 31 Dec 2026 23:25:47 +0000</pubDate>
+      <enclosure url="https://anchor.fm/s/fb8d89ec/podcast/play/98758603/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-20%2F395202703-44100-2-14e446ac79cec.m4a" length="76272631" type="audio/x-m4a" />
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>4716</itunes:duration>
+    </item>
+    <item>
+      <title>the Sharp End Podcast: Ep 123 - Maximizing Wilderness Preparedness - Insights from a Mountain Guide - Mark Smiley</title>
+      <description>From the Sharp End Podcast. Originally published 01 Apr 2026.</description>
+      <guid isPermaLink="false">pq-b9a00676e539ff16</guid>
+      <pubDate>Thu, 31 Dec 2026 23:26:47 +0000</pubDate>
+      <enclosure url="https://chrt.fm/track/CB49F9/http://feeds.soundcloud.com/stream/2293648523-the_sharp_end-ep-123-maximizing-wilderness.mp3" length="71931192" type="audio/mpeg" />
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2997</itunes:duration>
+    </item>
+    <item>
+      <title>Starlight and Storm: The Inner Thoughts of a Mountain Guide: Shortening the rope with Silas Rossi</title>
+      <description>From Starlight and Storm: The Inner Thoughts of a Mountain Guide. Originally published 17 Jan 2022.</description>
+      <guid isPermaLink="false">pq-d955175792c9e29a</guid>
+      <pubDate>Thu, 31 Dec 2026 23:27:47 +0000</pubDate>
+      <enclosure url="https://anchor.fm/s/b79e658/podcast/play/46292738/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-0-17%2F78024bf8-304d-66bf-0fef-6049bab82932.m4a" length="68688897" type="audio/x-m4a" />
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>4316</itunes:duration>
+    </item>
+    <item>
+      <title>Providence Medical Grand Rounds: Risk and Consequences: 15 Lessons from 2 Decades of Mountain Rescue</title>
+      <description>From Providence Medical Grand Rounds. Originally published 19 Jan 2021.</description>
+      <guid isPermaLink="false">pq-731be465998a0fab</guid>
+      <pubDate>Thu, 31 Dec 2026 23:28:47 +0000</pubDate>
+      <enclosure url="https://anchor.fm/s/56c4e52c/podcast/play/31510105/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-3-15%2F175988157-44100-2-642683852791.m4a" length="48497757" type="audio/x-m4a" />
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2998</itunes:duration>
+    </item>
+    <item>
+      <title>Delivering Adventure: Understanding Performance in a Crisis with André-Jean Maheu</title>
+      <description>From Delivering Adventure. Originally published 25 Jan 2024.</description>
+      <guid isPermaLink="false">pq-25c40c7123efbfb7</guid>
+      <pubDate>Thu, 31 Dec 2026 23:29:47 +0000</pubDate>
+      <enclosure url="https://podcasts.captivate.fm/media/0b6f42a5-fdc4-40f3-9f9b-38b5341e254b/S2-E7-YouTube-converted.mp3" length="62261138" type="audio/mpeg" />
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2596</itunes:duration>
+    </item>
+    <item>
+      <title>Delivering Adventure: Improving Performance in a Crisis with André-Jean Maheu</title>
+      <description>From Delivering Adventure. Originally published 02 Feb 2024.</description>
+      <guid isPermaLink="false">pq-6ead33ef3a394a3d</guid>
+      <pubDate>Thu, 31 Dec 2026 23:30:47 +0000</pubDate>
+      <enclosure url="https://podcasts.captivate.fm/media/939bef26-1a70-46e9-b2e1-773c66848291/S2-E8-YouTube-converted.mp3" length="75374306" type="audio/mpeg" />
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3143</itunes:duration>
+    </item>
+    <item>
+      <title>Prolonged Field Care Podcast: Prolonged Field care Podcast: Team Dynamics</title>
+      <description>From Prolonged Field Care Podcast. Originally published 27 Jun 2025.</description>
+      <guid isPermaLink="false">pq-9e034fbd0560e5cd</guid>
+      <pubDate>Thu, 31 Dec 2026 23:31:47 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/APO7843914444.mp3" length="26626925" type="audio/mpeg" />
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1664</itunes:duration>
+    </item>
+    <item>
+      <title>Wilderness Medicine Updates: Ep. 29 - Wilderness Orthopedics with Dr. Chris Healy</title>
+      <description>From Wilderness Medicine Updates. Originally published 18 Jan 2026.</description>
+      <guid isPermaLink="false">pq-efb2b9d5718f713b</guid>
+      <pubDate>Thu, 31 Dec 2026 23:32:47 +0000</pubDate>
+      <enclosure url="https://www.buzzsprout.com/2121343/episodes/18525548-ep-29-wilderness-orthopedics-with-dr-chris-healy.mp3" length="56347814" type="audio/mpeg" />
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>4691</itunes:duration>
+    </item>
+    <item>
+      <title>Wilderness Medicine Updates: Ep. 18 - Ketamine for Wilderness Pain Management with Dr. Christopher Van Tilburg</title>
+      <description>From Wilderness Medicine Updates. Originally published 12 Jan 2025.</description>
+      <guid isPermaLink="false">pq-8cfec3bf89e3ee3a</guid>
+      <pubDate>Thu, 31 Dec 2026 23:33:47 +0000</pubDate>
+      <enclosure url="https://www.buzzsprout.com/2121343/episodes/16424412-ep-18-ketamine-for-wilderness-pain-management-with-dr-christopher-van-tilburg.mp3" length="32849315" type="audio/mpeg" />
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2733</itunes:duration>
+    </item>
+    <item>
+      <title>Wilderness Medicine Updates: Ep. 30 - Rethinking Spinal Immobilization: EMS Evidence Update</title>
+      <description>From Wilderness Medicine Updates. Originally published 09 Feb 2026.</description>
+      <guid isPermaLink="false">pq-5de46c03b939105c</guid>
+      <pubDate>Thu, 31 Dec 2026 23:34:47 +0000</pubDate>
+      <enclosure url="https://www.buzzsprout.com/2121343/episodes/18650569-ep-30-rethinking-spinal-immobilization-ems-evidence-update.mp3" length="16524056" type="audio/mpeg" />
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1373</itunes:duration>
+    </item>
+    <item>
+      <title>World Extreme Medicine Podcast: What’s In Your Med Kit? Expedition Pharmacology with Daniel Grace</title>
+      <description>From World Extreme Medicine Podcast. Originally published 05 Aug 2025.</description>
+      <guid isPermaLink="false">pq-d8b57df6b9ebb5c3</guid>
+      <pubDate>Thu, 31 Dec 2026 23:35:47 +0000</pubDate>
+      <enclosure url="https://anchor.fm/s/7c76236c/podcast/play/105675832/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-21%2F8353c343-b4ac-9ab3-371f-352e19fdc0b4.mp3" length="61686001" type="audio/mpeg" />
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>2566</itunes:duration>
+    </item>
+    <item>
+      <title>Prolonged Field Care Podcast: PFC Podcast: EVACUATION MASTERY – Secrets for Handovers &amp; Critical Care Transport</title>
+      <description>From Prolonged Field Care Podcast. Originally published 16 Apr 2026.</description>
+      <guid isPermaLink="false">pq-1577a98247cf6554</guid>
+      <pubDate>Thu, 31 Dec 2026 23:36:47 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/APO2087086495.mp3" length="48391313" type="audio/mpeg" />
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3024</itunes:duration>
+    </item>
+    <item>
+      <title>Wilderness Medicine Updates: Ep. 28 - Laura McGladrey, Responder Alliance, and Stress Injury: How to Get Back to Green and Save Living While Saving Lives.</title>
+      <description>From Wilderness Medicine Updates. Originally published 14 Nov 2025.</description>
+      <guid isPermaLink="false">pq-31d5dc912a82b6b6</guid>
+      <pubDate>Thu, 31 Dec 2026 23:37:47 +0000</pubDate>
+      <enclosure url="https://www.buzzsprout.com/2121343/episodes/18192155-ep-28-laura-mcgladrey-responder-alliance-and-stress-injury-how-to-get-back-to-green-and-save-living-while-saving-lives.mp3" length="42931464" type="audio/mpeg" />
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>3573</itunes:duration>
+    </item>
+  </channel>
+</rss>
